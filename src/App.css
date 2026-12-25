@@ -1,0 +1,168 @@
+
+/* Главный контейнер */
+
+.app {
+    max-width: 600px;
+    margin: 60px auto;
+    padding: 32px;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+}
+
+.app h1 {
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 28px;
+    color: #263248;
+}
+
+/* Форма добавления */
+
+.todo-form {
+    display: flex;
+    gap: 10px;
+}
+
+.todo-form input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #dce1e9;
+    border-radius: 8px;
+    outline: none;
+}
+
+.todo-form input:focus {
+    border-color: #5278bd;
+}
+
+.todo-form button {
+    padding: 12px 18px;
+    background: #5278bd;
+    color: white;
+    border: none;
+    border-radius: 8px;
+}
+
+.todo-form button:hover {
+    background: #3e619f;
+}
+
+/* Панель фильтров */
+
+.todo-filters {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 24px 0;
+}
+
+.todo-filters button {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 8px;
+    background: #eef1f6;
+    color: #526078;
+}
+
+.todo-filters button:hover {
+    background: #dfe5ef;
+}
+
+.todo-filters button.active {
+    background: #5278bd;
+    color: white;
+}
+
+/* Список задач */
+
+.todo-list {
+    margin-top: 20px;
+}
+
+.todo-items {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* Отдельная задача */
+
+.todo-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px;
+    border: 1px solid #e5e9f0;
+    border-radius: 8px;
+}
+
+.todo-item input {
+    width: 17px;
+    height: 17px;
+    accent-color: #5278bd;
+}
+
+.todo-text {
+    flex: 1;
+    overflow-wrap: anywhere;
+}
+
+.todo-item input:checked + .todo-text {
+    text-decoration: line-through;
+    color: #9aa3b2;
+}
+
+/* Кнопка удаления */
+
+.delete-button {
+    padding: 7px 12px;
+    border: none;
+    border-radius: 6px;
+    background: #fceaea;
+    color: #c34242;
+}
+
+.delete-button:hover {
+    background: #f7dada;
+}
+
+/* Сообщение о пустом списке */
+
+.empty-message {
+    text-align: center;
+    color: #8993a3;
+    padding: 20px;
+}
+
+/* Счётчик задач */
+
+.task-counter {
+    margin-top: 24px;
+    padding-top: 16px;
+    border-top: 1px solid #e5e9f0;
+    color: #8993a3;
+    font-size: 14px;
+    text-align: center;
+}
+
+/* Адаптация для мобильных устройств */
+
+@media (max-width: 640px) {
+    .app {
+        margin: 20px 12px;
+        padding: 20px;
+    }
+
+    .todo-filters {
+        flex-wrap: wrap;
+    }
+
+    .todo-form button {
+        padding: 12px;
+    }
+}
